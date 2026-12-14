@@ -1,0 +1,33 @@
+{
+  "format": 1,
+  "name": "Specific Fonts",
+  "description": "Just a very specific font theme",
+  "plugins": {
+    "com.randomeagler.vice-city": {
+      "name": "Vice City Theme",
+      "description": "Vice City discord theme ported to Valenced",
+      "author": "randomeagler",
+      "channels": {
+        "latest": "1.0.2"
+      },
+      "versions": {
+        "1.0.2": {
+          "url": "https://randomeagler.github.io/vice-city-theme/pool/com.randomeagler.vice-city@1.0.2.zip",
+          "sha256": "4c4dc283386a9afee8ccb3ae82986ec0c454abe1fd53774526e570f46d80fe80",
+          "size": 689723,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            },
+            "valenced.api.themes": {
+              "version": ">=1.0.1 <2"
+            }
+          }
+        }
+      }
+    }
+  }
+}
